@@ -8,5 +8,5 @@ Proposed Structure of Encrypted Message
 Encryption Process:
 1. Pad Message
     ex 5 byte remainder:
-    M1 || M2 || ... || Mn-1 || Mn + '\x00\x00\x00\x00\x00' || '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00' + 5
+    `M1 || ... || Mn + '\x00\x00\x00\x00\x00' || '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00' + 5`
 2. Encrypt padded message block stream
