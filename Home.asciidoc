@@ -1,24 +1,12 @@
 Welcome to the CLAMBU wiki!
 
+Things we need to complete:
+Poster needs data/images/code (Luke)
+Code needs to be revised to make necessary changes to AD and tag (Ben)
+Need new images of encryption/decryption methods for CLAMBU paper and poster (Caroline)
+Security Proofs should be added to the paper (Ben)
+If anyone wants to research more about lightweight AEAD, example: SILC, EAX-prime, add to the paper!
+Add things that could be improved on CLAMBU to the end of the paper
 
-Proposed Structure of Encrypted Message
-
-`C1 || C2 || ... || Cn-1 || Cn || Tag (Encrypted) || AD (Encrypted) || IV (Public)`
-
-Encryption Process:
-
-1. Pad Message
-
-    Ex. With 5 char remainder:
-
-    `M1 || ... || Mn + '\x00\x00\x00\x00\x00'`
-
-2. Construct AD block
-
-    Ex. With 5 char remainder:
-
-    `'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00' + 5`
-
-2. Encrypt padded message block stream
 
 
