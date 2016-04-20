@@ -1,11 +1,17 @@
 Welcome to the CLAMBU wiki!
 
 Things we need to complete:
+
 Poster needs data/images/code (Luke)
+
 Code needs to be revised to make necessary changes to AD and tag (Ben)
+
 Need new images of encryption/decryption methods for CLAMBU paper and poster (Caroline)
+
 Security Proofs should be added to the paper (Ben)
+
 If anyone wants to research more about lightweight AEAD, example: SILC, EAX-prime, add to the paper!
+
 Add things that could be improved on CLAMBU to the end of the paper
 
 
